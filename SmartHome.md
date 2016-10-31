@@ -1,0 +1,1 @@
+* USB-OTG support http://plugable.com/products/usb2-otge100
