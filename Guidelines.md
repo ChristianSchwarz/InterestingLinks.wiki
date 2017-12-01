@@ -17,7 +17,7 @@ new XySettings(oldxySettings.getSubscriptionsMap(), oldXySettings.getFooBarXySet
 	  	
 vs
 
-	   ```java
+```java
    new PushSettings(subscriptions, fooBarSettings, id);
 ```
 	   
