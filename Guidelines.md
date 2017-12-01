@@ -12,7 +12,7 @@
 
 ***
 
-* klare Trennung in abstraktions Schichten
+* klare Trennung in Abstraktionsschichten
 
 
 ***
